@@ -6,8 +6,8 @@ This is a django based webapp which will allow you to manage an electronic compo
 
 # Organizational
 
-[Mission statement](Mission statement)
+[Mission statement](Mission%20statement)
 
 # Technical
 
-[Installation instructions](Installation instructions)
+[Installation instructions](Installation%20instructions)
